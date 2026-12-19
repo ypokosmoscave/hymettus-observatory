@@ -372,7 +372,7 @@ const caves = [
     "length": "46",
     "description": "Κατακόρυφο σπήλαιο με τρεις καταγραφείς θερμοκρασίας σε βάθη 5, 30 και 58 m.",
     "photos": [],
-    "analysis": "korifogrammi.html"
+    "card": "korifogrammi-card.html"
   },
   {
     "id": 29,
